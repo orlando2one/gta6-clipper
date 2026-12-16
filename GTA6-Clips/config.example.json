@@ -1,0 +1,6 @@
+{
+  "_help": "Copy to config.json to change anything. ~ means your home folder.",
+  "port": 8765,
+  "skills_dir": "~/.claude/skills",
+  "shorts_url": ""
+}

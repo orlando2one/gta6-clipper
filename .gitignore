@@ -1,0 +1,29 @@
+# secrets and machine-specific config (setup.ps1 writes config.json)
+.env
+skills/gta6-clipper/config.json
+.ready
+.venv/
+models/
+__pycache__/
+*.pyc
+*.bak
+*.bak-*
+
+# your clips, streams and state (never commit)
+GTA6-Clips/*/
+!GTA6-Clips/demo-run/
+GTA6-Clips/live/
+GTA6-Clips/voice/
+GTA6-Clips/*.json
+GTA6-Clips/*.jsonl
+GTA6-Clips/*.log
+GTA6-Clips/*.out
+GTA6-Clips/*.pid
+*.mp4
+*.wav
+*.m4a
+
+# the sample run ships with the repo
+!GTA6-Clips/config.example.json
+!GTA6-Clips/demo-run/
+!GTA6-Clips/demo-run/**

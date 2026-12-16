@@ -1,0 +1,33 @@
+{
+ "_comment": "Fixed facecam position per streamer, as fractions of the stream frame: [left, top, width, height]. Used instead of the automatic face finder when the streamer's cam is a cut-out the finder misses or the streamer leaves the frame. Keys are lowercase streamer names (as yt-dlp reports them).",
+ "jynxzi": [
+  0.0,
+  0.6,
+  0.296,
+  0.4
+ ],
+ "caseoh_": [
+  0.0,
+  0.127,
+  0.211,
+  0.277
+ ],
+ "kaicenat": [
+  0.0,
+  0.4,
+  0.205,
+  0.205
+ ],
+ "ohnepixel": [
+  0.07,
+  0.69,
+  0.22,
+  0.31
+ ],
+ "jynxzi_prev": [
+  0.708,
+  0.593,
+  0.292,
+  0.407
+ ]
+}
